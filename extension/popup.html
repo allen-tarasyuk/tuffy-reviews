@@ -49,6 +49,7 @@
 
 
   <main>
+    <p id="selected-product-context" class="muted" hidden></p>
 
     <!-- ===================================================== -->
     <!-- PRODUCT TAB -->
@@ -102,6 +103,14 @@
 
         </section>
 
+      </section>
+
+      <section id="selected-product" aria-labelledby="selected-product-heading" hidden>
+        <button id="back-to-results" class="secondary-button" type="button">Back to results</button>
+        <h2 id="selected-product-heading" tabindex="-1">Product details</h2>
+        <p id="product-detail-status" role="status" aria-live="polite"></p>
+        <button id="product-detail-retry" type="button" hidden>Retry product</button>
+        <div id="product-detail-content" aria-busy="false"></div>
       </section>
 
     </section>
