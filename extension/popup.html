@@ -78,11 +78,7 @@
             aria-describedby="search-help" autocomplete="off">
 
           <p id="search-help">
-<<<<<<< HEAD
-            Search the local Sprint 2 sample catalog by product name or product link.
-=======
             Search products saved in the database. Try Example Product or its saved link.
->>>>>>> main
           </p>
 
           <button id="search-button" type="submit">
@@ -135,6 +131,12 @@
         </p>
       </div>
 
+
+      <div id="review-connection" class="card" aria-busy="false">
+        <h3>Saved reviews</h3>
+        <p id="review-connection-status" role="status" aria-live="polite">Select a product to load its saved reviews.</p>
+        <button id="review-connection-retry" type="button" hidden>Retry reviews</button>
+      </div>
 
       <!-- Loading -->
       <div id="reviews-loading" class="card" hidden>
