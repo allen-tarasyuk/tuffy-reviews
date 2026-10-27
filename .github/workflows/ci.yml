@@ -157,12 +157,12 @@ jobs:
           pip install pytest httpx
 
       - name: Run Price Tracking tests
-  id: price-tracking-tests
-  run: |
-    python -m pytest \
-      backend/tests/test_price_tracking.py \
-      backend/tests/test_sprint4_ci_failure.py \
-      -v --junitxml=price-tracking-results.xml
+        id: price-tracking-tests
+        run: |
+          python -m pytest \
+          backend/tests/test_price_tracking.py \
+          backend/tests/test_sprint4_ci_failure.py \
+          -v --junitxml=price-tracking-results.xml
 
       - name: Upload Price Tracking test results
         if: always ()
